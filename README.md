@@ -1,2 +1,2 @@
 # packet-tracer-network
-Cisco Packet Tracer ile oluşturulan bu projede, kurumsal bir ağ topolojisi tasarlandı. Ağ; Muhasebe, İnsan Kaynakları, IT ve Sunucular olmak üzere dört VLAN’a ayrıldı. Departmanlar arası iletişim router-on-a-stick yöntemiyle sağlanarak güvenli ve yönetilebilir ağ trafiği oluşturuldu.
+Bu Packet Tracer projesi, Katman 3 Switch üzerinde VLAN'lar arası yönlendirme (Inter-VLAN Routing) ve DHCP hizmetlerini merkezileştiren bir kurumsal ağ mimarisidir. Kenar yönlendirici , ağı LAN, WAN ve izole bir DMZ bölgesi olarak üçe ayırır. Ağın internete çıkışı Dinamik NAT (PAT) ile, DMZ'deki web sunucusuna erişim ise Statik NAT ve ACL güvenlik kuralları ile sağlanmıştır.
